@@ -15,3 +15,5 @@
 - 20261111_crwv：一篇（CoreWeave 财报，需求是产能 10 倍；免费），文案见 20261111_crwv/文案.md。封面与拼图改用 Claude 的两张图。
 - 20261113_nvda_noconf：一篇（黄仁勋辞职后不看好英伟达长期，5 天跌 13%；免费），文案见 20261113_nvda_noconf/文案.md。
 - 20261113_nvda_board：一篇（决定英伟达未来的董事来自塔可钟和 NFL；免费），文案见 20261113_nvda_board/文案.md。
+- 20261220_aq_engineai_flip：AQ，EngineAI T800 三周后空翻（帖1+帖2合并；免费），文案见该目录。
+- 20261220_ar_lidar_scurve：AR，机器人激光雷达与S曲线（RoboSense +309%；充电，试看50s），文案见该目录。
