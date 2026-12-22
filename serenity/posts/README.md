@@ -17,6 +17,6 @@
 - 20261113_nvda_board：一篇（决定英伟达未来的董事来自塔可钟和 NFL；免费），文案见 20261113_nvda_board/文案.md。
 - 20261220_aq_engineai_flip：AQ，EngineAI T800 三周后空翻（帖1+帖2合并；免费），文案见该目录。
 - 20261220_ar_lidar_scurve：AR，机器人激光雷达与S曲线（RoboSense +309%；充电，试看45s），文案见该目录。
-- 20261223_as_sive_wt_order：AS，WT 向 Sivers 下 100mW 激光器初始订单 + 云厂商兴趣 + Riber/STM 设备链（三帖合并；充电，试看 80s）。
-- 20261223_at_ibiden_2035：AT，Ibiden 产能近乎售罄至 2035 + 作者回复（两帖合并；免费）。
-- 20261223_au_aglt_171：AU，AGLT 月涨 171% 及作者回应批评者（两帖合并；免费）。
+- 20261223_as_sive_wt_order：AS，WT 向 Sivers 下 100mW 激光器初始订单 + 云厂商兴趣 + Riber/STM 设备链（三帖合并；充电 18元档，试看 75s，74.4s 处补 1.2s 静音；北京 12-23 20:00；BV1BsU1zYEGV）。
+- 20261223_at_ibiden_2035：AT，Ibiden 产能近乎售罄至 2035 + 作者回复（两帖合并；免费；北京 12-23 08:00；BV1zsU1zYEKH）。
+- 20261223_au_aglt_171：AU，AGLT 月涨 171% 及作者回应批评者（两帖合并；免费；北京 12-23 12:00；BV1BsU1zYEKD）。
