@@ -20,3 +20,5 @@
 - 20261223_as_sive_wt_order：AS，WT 向 Sivers 下 100mW 激光器初始订单 + 云厂商兴趣 + Riber/STM 设备链（三帖合并；充电 18元档，试看 75s，74.4s 处补 1.2s 静音；北京 12-23 20:00；BV1BsU1zYEGV）。
 - 20261223_at_ibiden_2035：AT，Ibiden 产能近乎售罄至 2035 + 作者回复（两帖合并；免费；北京 12-23 08:00；BV1zsU1zYEKH）。
 - 20261223_au_aglt_171：AU，AGLT 月涨 171% 及作者回应批评者（两帖合并；免费；北京 12-23 12:00；BV1BsU1zYEKD）。
+
+- 20261226_av_klingelnberg：AV，Klingelnberg 私有化与人形机器人精密齿轮设备链（主帖+作者回复，网友留言作上下文；免费）。
