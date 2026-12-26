@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 # 20261227 批次（AW/AX/AY/AZ/BA）封面与拼图。AZ 无截图，BA 的帖子本体无截图（有公告截图），用文字卡补。
+# 规则：文字卡是新排的，不是原帖截图；凡写到台湾一律写“中国台湾”，不写国别（China/Chinese/domestic）。
 # 用法：在 serenity 目录运行 python3 posts/20261227_make.py（附件见 /mnt/user-data/uploads/）
 import sys, os; sys.path.insert(0,'tools')
 from PIL import Image, ImageDraw, ImageFont
@@ -8,6 +9,19 @@ U='/mnt/user-data/uploads/'
 W,H=1273,716; TOP=20; BOTTOM=125; AV=H-TOP-BOTTOM
 F='/usr/share/fonts/opentype/inter/Inter-Regular.otf'; FB='/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
 IMG={'01':'b7675cb7-image.jpg','02':'43a310f0-image.jpg','03':'47353b27-image.jpg','04':'5451d5cd-image.jpg','05':'283cdf07-image.jpg','06':'1f069150-image.jpg','07':'eb4a6919-image.jpg','08':'15d7d588-image.png','09':'c8a7993f-image.jpg','10':'f0413c63-image.png','11':'5979f670-image.jpg','12':'f9eabbdd-image.jpg'}
+import glob
+CJK=(glob.glob('/usr/share/fonts/**/NotoSansCJK-Regular.ttc',recursive=True) or glob.glob('/usr/share/fonts/**/NotoSansCJK*Regular*',recursive=True) or [None])[0]
+def _cjk(ch): return '\u2e80'<=ch<='\u9fff' or '\uff00'<=ch<='\uffef' or '\u3000'<=ch<='\u303f'
+def tlen(d,t,f):
+    # 混排宽度：CJK 字符用 Noto Sans CJK，其余用 Inter
+    cf=ImageFont.truetype(CJK,f.size) if CJK else f
+    return sum(d.textlength(c,font=(cf if _cjk(c) else f)) for c in t)
+def tdraw(d,xy,t,f,fill):
+    cf=ImageFont.truetype(CJK,f.size) if CJK else f
+    x,y=xy
+    for c in t:
+        ff=cf if _cjk(c) else f
+        d.text((x,y),c,font=ff,fill=fill); x+=d.textlength(c,font=ff)
 def canvas(): return Image.new('RGB',(W,H),'black')
 def row(keys,gap=24,h=AV):
     ims=[Image.open(U+IMG[k]).convert('RGB') for k in keys]
@@ -22,7 +36,7 @@ def wrap(d,text,font,maxw):
     out=[];line=''
     for w in text.split(' '):
         t=(line+' '+w).strip()
-        if d.textlength(t,font=font)<=maxw: line=t
+        if tlen(d,t,font)<=maxw: line=t
         else: out.append(line); line=w
     out.append(line); return out
 def card(blocks,name,handle,when,stats=None,width=1180,fs=24,pad=26,gap=14):
@@ -38,7 +52,7 @@ def card(blocks,name,handle,when,stats=None,width=1180,fs=24,pad=26,gap=14):
     y=pad+hh
     for l in lines:
         if l is None: y+=gap
-        else: d.text((pad,y),l[0],font=f,fill=(235,235,235)); y+=lh
+        else: tdraw(d,(pad,y),l[0],f,(235,235,235)); y+=lh
     if stats: d.text((pad,y+6),stats,font=f2,fill=(130,135,142))
     return im
 def page(cards,gap=24):
@@ -75,6 +89,6 @@ page([a3]).save(D['az']+'04_collage.png')
 T2='2026-12-27 05:26 JST'
 b1=card(["Cambridge filing on CW lasers this week, for merchant CW laser read through ( $SIVE, Furukawa, and co.):","- \"CW laser chips are currently in short supply, with overall demand exceeding supply.\"","- \"Given the current shortage of laser chips, commercial procurement agreements alone make it difficult to secure stable production capacity over the long term\"","- 3 of its 4 CW laser suppliers had supply limitations.","- Insufficient laser availability could delay deliveries of over 10 million optical module","For their 4 suppliers:","1. Supplier A: Overseas supplier expanding too slowly, losing share","2. Supplier B: Deliveries declining since Q3 2026, no guaranteed 2027 supply","3. Supplier C: Insufficient allocation to cover its entire 2027 requirements","4. Suzhou Dingxin: Largest supplier, receiving strategic investment to secure priority allocation"],N,Hd,T2,width=1180,fs=22,gap=8)
 page([b1]).save(D['ba']+'02_collage.png')
-b2=card(["I'm guessing Landmark for A, Yuanjie for B, Nanjing Casela for C (this is speculation). Since unofficial investor meeting notes said: \"Our two primary suppliers are Yuanjie Technology and Taiwan's LandMark Optoelectronics.\"","Orders primarily focused on 70mW and 100mW lasers.","In regards to Chinese laser landscape: \"Only a limited number of domestic manufacturers are capable of consistently delivering CW laser chips in large volumes, and even fewer have passed qualification.\"","Another disclosure showed CW DFB gross margins reaching around 62% (Suzhou Dingxin's Jan-August margins).","CIG also disclosed: North American cloud customers evaluate module manufacturers based on whether they have secured sufficient laser supply.","Heavily bullish read through on merchant CW laser players, especially if sufficient laser capacity is required to win hyperscalers... and finding availability is difficult (explaining why they proposed a 20% stake in Suzhou Dingxin to secure allocations).","There's additional incentives to accelerate the qualification + supply procurement from more merchant laser players."],N,Hd,T2,stats='16,042 Views   9 Replies   8 Reposts   40 Likes   16 Bookmarks',width=1180,fs=22,gap=8)
+b2=card(["I'm guessing Landmark for A, Yuanjie for B, Nanjing Casela for C (this is speculation). Since unofficial investor meeting notes said: \"Our two primary suppliers are Yuanjie Technology and 中国台湾的 LandMark Optoelectronics.\"","Orders primarily focused on 70mW and 100mW lasers.","In regards to the laser landscape: \"Only a limited number of manufacturers are capable of consistently delivering CW laser chips in large volumes, and even fewer have passed qualification.\"","Another disclosure showed CW DFB gross margins reaching around 62% (Suzhou Dingxin's Jan-August margins).","CIG also disclosed: North American cloud customers evaluate module manufacturers based on whether they have secured sufficient laser supply.","Heavily bullish read through on merchant CW laser players, especially if sufficient laser capacity is required to win hyperscalers... and finding availability is difficult (explaining why they proposed a 20% stake in Suzhou Dingxin to secure allocations).","There's additional incentives to accelerate the qualification + supply procurement from more merchant laser players."],N,Hd,T2,stats='16,042 Views   9 Replies   8 Reposts   40 Likes   16 Bookmarks',width=1180,fs=22,gap=8)
 page([b2]).save(D['ba']+'03_collage.png')
 row(['10','11']).save(D['ba']+'04_collage.png')
