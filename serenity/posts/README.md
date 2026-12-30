@@ -30,5 +30,5 @@
 - 20261229_bb_optical_asp：BB，光模块涨价最高30%与 DSP/激光器瓶颈（充电 18元档，实测试看 75s，70.55s 处补 4.6s 静音；北京 12-29 20:00；BV15H2PzqEdN）。
 - 20261229_bc_cuba_beneficiaries：BC，美军打击古巴与作者列的受益标的（免费；3帖背景合并；北京 12-29 08:00；BV1LH2PzqENP）。
 - 20261230_bd_sive_2027：BD，SIVE 半年跌80%仍是作者2027首选（免费；北京 12-30 08:00；BV12H2zzWEvK）。
-- 20261231_be_shaz_neocloud：BE，Sharon AI 9.2亿美元GPU合同与新云定价（充电，试看65s）。
-- 20261231_bf_nbis_sive_thoughts：BF，作者回复网友：NBIS、SIVE、美光等取舍（免费）。
+- 20261231_be_shaz_neocloud：BE，Sharon AI 9.2亿美元GPU合同与新云定价（充电 18元档，实测试看70s；北京 12-31 20:00；BV1sF2mzrErP）。
+- 20261231_bf_nbis_sive_thoughts：BF，作者回复网友：NBIS、SIVE、美光等取舍（免费；北京 12-31 08:00；BV1PF2mzrESu）。
