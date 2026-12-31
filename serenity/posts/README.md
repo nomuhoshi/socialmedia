@@ -32,4 +32,4 @@
 - 20261230_bd_sive_2027：BD，SIVE 半年跌80%仍是作者2027首选（免费；北京 12-30 08:00；BV12H2zzWEvK）。
 - 20261231_be_shaz_neocloud：BE，Sharon AI 9.2亿美元GPU合同与新云定价（充电 18元档，实测试看70s；北京 12-31 20:00；BV1sF2mzrErP）。
 - 20261231_bf_nbis_sive_thoughts：BF，作者回复网友：NBIS、SIVE、美光等取舍（免费；北京 12-31 08:00；BV1PF2mzrESu）。
-- 20270101_bg_inp_oversupply：BG，磷化铟衬底过剩论反驳 + TrendForce 光学短缺摘要（2帖合并；充电，试看60s）。
+- 20270101_bg_inp_oversupply：BG，磷化铟衬底过剩论反驳 + TrendForce 光学短缺摘要（2帖合并；充电 18元档，实测试看 75s，74.05s 处补 0.9s 静音；北京 2027-01-01 08:00；BV1Fi2tzLEvP）。
